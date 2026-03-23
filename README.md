@@ -124,4 +124,4 @@ This repository contains the backend server code for the School Project applicat
 ## 📚 Client Repository
 
 The frontend client code is available in:
-[school-management-client](https://github.com/nechami795/school-management-client)
+[school-management-client](https://github.com/nechami795/school-managemet-client)
